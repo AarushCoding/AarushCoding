@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hi! My name is Aarush Naik and I am a high school student who is very interested in Machine Learning and Python.
+
+I'm currently working on a few beginner Machine Learning models to develop the fundamentals.
+
+I have made a few projects already like a house prediction system and flight prediction system.
+
+I use Python and Scikit-Learn to program.
+
+Thanks for reading!
